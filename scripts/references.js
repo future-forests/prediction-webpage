@@ -1,10 +1,13 @@
 // Central bibliography used by the citation and reference tooltip system.
+// style used: "Basic and Applied Ecology"
+// in-text use: <sup class="cite-ref" data-cite="West 1997"></sup>
 window.BASIS_BIBLIO={
   'Akeret 2015': 'Akeret, J., Refregier, A., Amara, A., Seehars, S., & Hasner, C. (2015). Approximate Bayesian computation for forward modeling in cosmology. Journal of Cosmology and Astroparticle Physics, 2015, 043. https://doi.org/10.1088/1475-7516/2015/08/043',
   'Augusiak 2014': 'Augusiak, J., Van den Brink, P. J., & Grimm, V. (2014). Merging validation and evaluation of ecological models to ‘evaludation’: A review of terminology and a practical approach. Ecological Modelling, Population Models for Ecological Risk Assessment of Chemicals, 280, 117–128. https://doi.org/10.1016/j.ecolmodel.2013.11.009',
   'Bahn 2013': 'Bahn, V., & McGill, B. J. (2013). Testing the predictive performance of distribution models. Oikos, 122(3), 321-331. https://doi.org/10.1111/j.1600-0706.2012.00299.x',
   'Baragatti 2026': 'Baragatti, M., Casenave, C., Cloez, B., Métivier, D., & Sanchez, I. (2026). Approximate Bayesian Computation with Deep Learning and conformal prediction. Journal of Computational and Graphical Statistics, 35(1), 443-460. https://doi.org/10.1080/10618600.2025.2546446',
-  'Barber 2012':'Barber, D. (2012). Bayesian Reasoning and Machine Learning. Cambridge University Press',
+  'Barber 2012': 'Barber, D. (2012). Bayesian Reasoning and Machine Learning. Cambridge University Press',
+  'Bauer 2015': 'Bauer, P., Thorpe, A., & Brunet, G. (2015). The quiet revolution of numerical weather prediction. Nature, 525(7567), 47-55. https://doi.org/10.1038/nature14956',
   'Benaroya 2005':'Benaroya, H., & Han, S. M. (2005). Probability Models in Engineering and Science. Taylor & Francis.',
   'Bishop 2024':'Bishop, C. M., & Bishop, H. (2024). Deep Learning: Foundations and Concepts. Springer',
   'Cerqueira 2020': 'Cerqueira, V., Torgo, L., & Mozetič, I. (2020). Evaluating time series forecasting models: An empirical study on performance estimation methods. Machine Learning, 109(11), 1997-2028. https://doi.org/10.1007/s10994-020-05910-7',
@@ -16,6 +19,7 @@ window.BASIS_BIBLIO={
   'Dormann 2020': 'Dormann, C. F. (2020). Calibration of probability predictions from machine-learning and statistical models. Global Ecology and Biogeography, 29(4), 760-765. https://doi.org/10.1111/geb.13070',
   'Dormann 2025': 'Dormann, C. F., & Ellison, A. M. (2025). Statistics by Simulation: A Synthetic Data Approach. Princeton University Press.',
   'Dormann 2026':'Dormann, C. F., Kaber, Y., & Hartig, F. (2026). Full prediction uncertainty quantification: A plea from science and decision making. In Advances in Ecological Research (Vol. 74, pp. 191-212). Elsevier. https://doi.org/10.1016/bs.aecr.2026.02.003',
+  'Edwards 2010': 'Edwards, P. N. (2010). A Vast Machine: Computer Models, Climate Data, and the Politics of Global Warming. MIT Press.',
   'Farmer 2024':'Farmer, J. D. (2024). Making Sense of Chaos: A Better Economics for a Better World. Yale University Press.',
   'Fischer 2025': 'Fischer, R., Anders, T., Bugmann, H., Djahangard, M., Dreßler, G., Hetzer, J., Hickler, T., Hiltner, U., Marano, G., Sperlich, D., Yousefpour, R., & Knapp, N. (2025). Perspectives for forest modeling to improve the representation of drought-related tree mortality. Journal Für Kulturpflanzen, 77(02), 50-69. https://doi.org/10.5073/JfK.2025.02.05',
   'Frieler 2017': 'Frieler, K., Lange, S., Piontek, F., Reyer, C. P. O., Schewe, J., Warszawski, L., Zhao, F., Chini, L., Denvil, S., Emanuel, K., Geiger, T., Halladay, K., Hurtt, G., Mengel, M., Murakami, D., Ostberg, S., Popp, A., Riva, R., Stevanovic, M., … Yamagata, Y. (2017). Assessing the impacts of 1.5 °C global warming-simulation protocol of the Inter-Sectoral Impact Model Intercomparison Project (ISIMIP2b). Geoscientific Model Development, 10(12), 4321-4345. https://doi.org/10.5194/gmd-10-4321-2017', 
@@ -31,6 +35,7 @@ window.BASIS_BIBLIO={
   'Matheson 1976':'Matheson, J. E., & Winkler, R. L. (1976). Scoring rules for continuous probability distributions. Management Science, 22(10), 1087-1096. https://doi.org/10.1287/mnsc.22.10.1087',
   'Oberpriller 2021': 'Oberpriller, J., Cameron, D. R., Dietze, M. C., & Hartig, F. (2021). Towards robust statistical inference for complex computer models. Ecology Letters, 24(6), 1251-1261. https://doi.org/10.1111/ele.13728',
   'Oreskes 1994': 'Oreskes, N., Shrader-Frechette, K., & Belitz, K. (1994). Verification, validation, and confirmation of numerical models in the earth sciences. Science, 263(5147), 641-646. https://doi.org/10.1126/science.263.5147.641',
+  'Nystrom 2026': 'Nyström, J., Smith, J. R., Mandle, L., Gonzalez, A., Schön, T. B., & Andermann, T. (2026). Global biodiversity models exhibit low predictive accuracy on local scales. Nature Ecology & Evolution, 10(12), 2333–2346. https://doi.org/10.1038/s41559-026-03205-z',
   'Ploton 2020': 'Ploton, P., Mortier, F., Réjou-Méchain, M., Barbier, N., Picard, N., Rossi, V., Dormann, C. F., Cornu, G., Viennois, G., Bayol, N., Lyapustin, A., Gourlet-Fleury, S., & Pélissier, R. (2020). Spatial validation reveals poor predictive performance of large-scale ecological mapping models. Nature Communications, 11(1), Article 1. https://doi.org/10.1038/s41467-020-18321-y',
   'Roberts 2017':'Roberts, D. R., Bahn, V., Ciuti, S., Boyce, M. S., Elith, J., Guillera-Arroita, G., ... & Dormann, C. F. (2017). Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure. Ecography, 40(8), 913-929. https://doi.org/10.1111/ecog.02881',
   'Saltelli 2004': 'Saltelli, A., Tarantola, S., Campolongo, F., & Ratto, M. (2004). Sensitivity Analysis in Practice: A Guide to Assessing Scientific Models (1st ed.). Wiley.',
