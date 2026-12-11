@@ -157,6 +157,17 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--parchment);color:
   max-width:600px;color:rgba(255,255,255,0.7);
   font-size:.875rem;line-height:1.7;
 }
+/* Secondary menu (bones, attention, glossary, references): small, light blue so it reads as links */
+.header-extra-links{
+  display:flex;flex-wrap:wrap;gap:4px 18px;
+  margin-top:14px;font-size:.8rem;
+}
+.header-extra-links a{
+  color:#9fcdf2;text-decoration:none;
+  transition:color .15s;
+}
+.header-extra-links a:hover,
+.header-extra-links a:focus-visible{color:#d4ebfc;text-decoration:underline}
 .wrap{max-width:840px;margin:0 auto;padding:36px 28px 80px}
 
 /* ── QUICK CONTROLS ──────────────────────────────────────── */
@@ -967,6 +978,7 @@ body.show-links #connector-svg{display:block}
 @media(max-width:700px){
   .sidebar{display:none}
   .page-body{margin-left:0}
+  .header-extra-links{gap:4px 14px;margin-top:12px;font-size:.74rem}
   .header-corner-links{
     top:8px;
     right:10px;
